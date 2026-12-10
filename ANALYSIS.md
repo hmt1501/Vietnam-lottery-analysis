@@ -108,10 +108,10 @@ Loto (2-digit) frequency and special-prize delta charts for every Central (XSMT)
 </details>
 
 <details>
-  <summary><b>Xổ số Đồng Nai</b> (<code>xsdn</code>) — 64 kỳ</summary>
+  <summary><b>Xổ số Đồng Nai</b> (<code>xsdn</code>) — 65 kỳ</summary>
 
 
-  Loto count — Max: 20 · Min: 5 · Mean: 11.52 · Std: 3.43
+  Loto count — Max: 20 · Min: 5 · Mean: 11.7 · Std: 3.49
 
 
   ![Loto](images/xsdn/loto.jpg)
@@ -125,10 +125,10 @@ Loto (2-digit) frequency and special-prize delta charts for every Central (XSMT)
 </details>
 
 <details>
-  <summary><b>Xổ số Cần Thơ</b> (<code>xsct</code>) — 64 kỳ</summary>
+  <summary><b>Xổ số Cần Thơ</b> (<code>xsct</code>) — 65 kỳ</summary>
 
 
-  Loto count — Max: 20 · Min: 5 · Mean: 11.52 · Std: 3.22
+  Loto count — Max: 20 · Min: 5 · Mean: 11.7 · Std: 3.28
 
 
   ![Loto](images/xsct/loto.jpg)
@@ -142,10 +142,10 @@ Loto (2-digit) frequency and special-prize delta charts for every Central (XSMT)
 </details>
 
 <details>
-  <summary><b>Xổ số Sóc Trăng</b> (<code>xsst</code>) — 64 kỳ</summary>
+  <summary><b>Xổ số Sóc Trăng</b> (<code>xsst</code>) — 65 kỳ</summary>
 
 
-  Loto count — Max: 21 · Min: 3 · Mean: 11.52 · Std: 3.48
+  Loto count — Max: 22 · Min: 3 · Mean: 11.7 · Std: 3.51
 
 
   ![Loto](images/xsst/loto.jpg)
@@ -434,10 +434,10 @@ Loto (2-digit) frequency and special-prize delta charts for every Central (XSMT)
 </details>
 
 <details>
-  <summary><b>Xổ số Đà Nẵng</b> (<code>xsdna</code>) — 128 kỳ</summary>
+  <summary><b>Xổ số Đà Nẵng</b> (<code>xsdna</code>) — 129 kỳ</summary>
 
 
-  Loto count — Max: 36 · Min: 12 · Mean: 23.04 · Std: 4.75
+  Loto count — Max: 36 · Min: 12 · Mean: 23.22 · Std: 4.77
 
 
   ![Loto](images/xsdna/loto.jpg)
@@ -451,10 +451,10 @@ Loto (2-digit) frequency and special-prize delta charts for every Central (XSMT)
 </details>
 
 <details>
-  <summary><b>Xổ số Khánh Hòa</b> (<code>xskh</code>) — 128 kỳ</summary>
+  <summary><b>Xổ số Khánh Hòa</b> (<code>xskh</code>) — 129 kỳ</summary>
 
 
-  Loto count — Max: 35 · Min: 14 · Mean: 23.04 · Std: 4.52
+  Loto count — Max: 35 · Min: 14 · Mean: 23.22 · Std: 4.48
 
 
   ![Loto](images/xskh/loto.jpg)
