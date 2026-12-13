@@ -1342,5 +1342,26 @@
     "prize6_3":19,
     "prize7":98,
     "prize8":36
+  },
+  {
+    "date":"2026-12-12T00:00:00.000",
+    "special":47,
+    "prize1":9,
+    "prize2":80,
+    "prize3_1":60,
+    "prize3_2":62,
+    "prize4_1":91,
+    "prize4_2":98,
+    "prize4_3":21,
+    "prize4_4":7,
+    "prize4_5":89,
+    "prize4_6":88,
+    "prize4_7":27,
+    "prize5":17,
+    "prize6_1":33,
+    "prize6_2":31,
+    "prize6_3":94,
+    "prize7":89,
+    "prize8":26
   }
 ]
