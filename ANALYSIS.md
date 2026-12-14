@@ -312,10 +312,10 @@ Loto (2-digit) frequency and special-prize delta charts for every Central (XSMT)
 </details>
 
 <details>
-  <summary><b>Xổ số Tiền Giang</b> (<code>xstg</code>) — 64 kỳ</summary>
+  <summary><b>Xổ số Tiền Giang</b> (<code>xstg</code>) — 65 kỳ</summary>
 
 
-  Loto count — Max: 21 · Min: 5 · Mean: 11.52 · Std: 3.27
+  Loto count — Max: 21 · Min: 5 · Mean: 11.7 · Std: 3.39
 
 
   ![Loto](images/xstg/loto.jpg)
@@ -329,10 +329,10 @@ Loto (2-digit) frequency and special-prize delta charts for every Central (XSMT)
 </details>
 
 <details>
-  <summary><b>Xổ số Kiên Giang</b> (<code>xskg</code>) — 64 kỳ</summary>
+  <summary><b>Xổ số Kiên Giang</b> (<code>xskg</code>) — 65 kỳ</summary>
 
 
-  Loto count — Max: 20 · Min: 3 · Mean: 11.52 · Std: 3.45
+  Loto count — Max: 20 · Min: 3 · Mean: 11.7 · Std: 3.45
 
 
   ![Loto](images/xskg/loto.jpg)
@@ -346,10 +346,10 @@ Loto (2-digit) frequency and special-prize delta charts for every Central (XSMT)
 </details>
 
 <details>
-  <summary><b>Xổ số Đà Lạt</b> (<code>xsdl</code>) — 64 kỳ</summary>
+  <summary><b>Xổ số Đà Lạt</b> (<code>xsdl</code>) — 65 kỳ</summary>
 
 
-  Loto count — Max: 23 · Min: 4 · Mean: 11.52 · Std: 3.47
+  Loto count — Max: 24 · Min: 4 · Mean: 11.7 · Std: 3.5
 
 
   ![Loto](images/xsdl/loto.jpg)
@@ -383,10 +383,10 @@ Loto (2-digit) frequency and special-prize delta charts for every Central (XSMT)
 </details>
 
 <details>
-  <summary><b>Xổ số Huế</b> (<code>xstth</code>) — 129 kỳ</summary>
+  <summary><b>Xổ số Huế</b> (<code>xstth</code>) — 130 kỳ</summary>
 
 
-  Loto count — Max: 37 · Min: 12 · Mean: 23.22 · Std: 5.07
+  Loto count — Max: 37 · Min: 13 · Mean: 23.4 · Std: 5.05
 
 
   ![Loto](images/xstth/loto.jpg)
@@ -451,10 +451,10 @@ Loto (2-digit) frequency and special-prize delta charts for every Central (XSMT)
 </details>
 
 <details>
-  <summary><b>Xổ số Khánh Hòa</b> (<code>xskh</code>) — 129 kỳ</summary>
+  <summary><b>Xổ số Khánh Hòa</b> (<code>xskh</code>) — 130 kỳ</summary>
 
 
-  Loto count — Max: 35 · Min: 14 · Mean: 23.22 · Std: 4.48
+  Loto count — Max: 35 · Min: 14 · Mean: 23.4 · Std: 4.44
 
 
   ![Loto](images/xskh/loto.jpg)
@@ -587,10 +587,10 @@ Loto (2-digit) frequency and special-prize delta charts for every Central (XSMT)
 </details>
 
 <details>
-  <summary><b>Xổ số Kon Tum</b> (<code>xskt</code>) — 64 kỳ</summary>
+  <summary><b>Xổ số Kon Tum</b> (<code>xskt</code>) — 65 kỳ</summary>
 
 
-  Loto count — Max: 21 · Min: 5 · Mean: 11.52 · Std: 3.0
+  Loto count — Max: 21 · Min: 5 · Mean: 11.7 · Std: 3.08
 
 
   ![Loto](images/xskt/loto.jpg)
